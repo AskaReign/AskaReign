@@ -1,5 +1,5 @@
 ## Welcome
-I’m trying to improve my algorithmic knowledge and coding skills.
+Wow what a wonderful place.
 ## What to expect from me in 2026
 
 >"Expect nothing. Live frugally on **surprise**."
